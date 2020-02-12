@@ -1,1 +1,1 @@
-Welcome to the seattle-javascript-401d34 wiki!
+Here you'll find all of the readings for this class, organized on the right hand toolbar.
